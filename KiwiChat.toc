@@ -1,0 +1,8 @@
+## Interface: 16001, 16000
+## Title: KiwiChat
+## Notes: Small whisper text box alert for WoW Forever. Right-click drag, left-click close.
+## Author: UI Collaborator
+## Version: 1.2
+
+KiwiChat.lua
+
